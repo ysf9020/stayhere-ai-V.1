@@ -1,0 +1,3 @@
+// components/trip - Trip display components
+// This directory contains components for displaying trip results
+export {};

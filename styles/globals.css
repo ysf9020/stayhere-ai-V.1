@@ -1,0 +1,60 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  background: #ffffff;
+  font-family: ui-sans-serif, system-ui;
+}
+
+/* Date input styling to match other inputs */
+input[type="date"] {
+  color-scheme: light;
+}
+
+input[type="date"]::-webkit-datetime-edit-text,
+input[type="date"]::-webkit-datetime-edit-month-field,
+input[type="date"]::-webkit-datetime-edit-day-field,
+input[type="date"]::-webkit-datetime-edit-year-field {
+  color: #9ca3af;
+}
+
+input[type="date"]:valid::-webkit-datetime-edit-text,
+input[type="date"]:valid::-webkit-datetime-edit-month-field,
+input[type="date"]:valid::-webkit-datetime-edit-day-field,
+input[type="date"]:valid::-webkit-datetime-edit-year-field {
+  color: #111827;
+}
+
+/* LABEL */
+.form-label {
+  @apply block text-gray-700 mb-2 text-sm font-medium;
+}
+
+/* INPUT */
+.form-input {
+  @apply w-full px-4 py-3 bg-white border border-gray-300 rounded-xl text-gray-900 placeholder-gray-400 focus:outline-none focus:border-fuchsia-400 focus:ring-1 focus:ring-fuchsia-400;
+}
+
+/* TAG BUTTONS */
+.tag-btn {
+  @apply px-5 py-2 rounded-full border border-gray-300 text-gray-700 hover:bg-gray-100 transition;
+}
+
+.tag-selected {
+  @apply bg-gradient-to-r from-fuchsia-500 to-purple-500 text-white border-none;
+}
+
+/* CALENDAR INPUT WITH ICON */
+.input-with-icon {
+  @apply relative flex items-center;
+}
+
+.icon-calendar {
+  @apply absolute right-3 w-5 h-5 text-gray-500 pointer-events-none;
+}
+
+/* SUBMIT BUTTON */
+.submit-btn {
+  @apply w-full bg-gradient-to-r from-fuchsia-500 to-purple-500 text-white text-lg font-medium py-4 rounded-2xl mt-6 hover:opacity-90 transition shadow-lg shadow-fuchsia-500/20;
+}
